@@ -1,0 +1,32 @@
+{
+  // 混沌香气事件中的内心独白
+  "SYRA_NOTHING_THERE_CHARACTER_NOTHING_THERE.aromaPrinciple": "[sine][blue]……空无……[/blue][/sine]",
+  // 多人模式：存活时回合结束对白
+  "SYRA_NOTHING_THERE_CHARACTER_NOTHING_THERE.banter.alive.endTurnPing": "……",
+  // 多人模式：死亡后回合结束对白
+  "SYRA_NOTHING_THERE_CHARACTER_NOTHING_THERE.banter.dead.endTurnPing": "……",
+  // 自定义模式文本
+  "SYRA_NOTHING_THERE_CHARACTER_NOTHING_THERE.cardsModifierDescription": "一无所有的卡牌现在会出现在奖励和商店中。",
+  // 卡池名字
+  "SYRA_NOTHING_THERE_CHARACTER_NOTHING_THERE.cardsModifierTitle": "一无所有卡牌",
+  // 角色选择界面描述
+  "SYRA_NOTHING_THERE_CHARACTER_NOTHING_THERE.description": "[thinky_dots][color=red]身 披 所 爱 之 人 的 躯 壳\n模 仿 着 其 他 爬 塔 者\n[i] H E L L O ？[/i][/color][/thinky_dots]",
+  // 死亡时事件对话
+  "SYRA_NOTHING_THERE_CHARACTER_NOTHING_THERE.eventDeathPrevention": "我的 [b][color=red]伙伴们[/color][/b] 需要我……",
+  // 沉没宝库事件中对金币的独白
+  "SYRA_NOTHING_THERE_CHARACTER_NOTHING_THERE.goldMonologue": "[sine]这些金币……也许能派上用场……[/sine]",
+  // 物主形容词，用于动态文本
+  "SYRA_NOTHING_THERE_CHARACTER_NOTHING_THERE.possessiveAdjective": "他的",
+  // 宾语代词
+  "SYRA_NOTHING_THERE_CHARACTER_NOTHING_THERE.pronounObject": "他",
+  // 所有格代词
+  "SYRA_NOTHING_THERE_CHARACTER_NOTHING_THERE.pronounPossessive": "他的",
+  // 主语代词
+  "SYRA_NOTHING_THERE_CHARACTER_NOTHING_THERE.pronounSubject": "他",
+  // 角色名（标题用）
+  "SYRA_NOTHING_THERE_CHARACTER_NOTHING_THERE.title": "一无所有",
+  // 角色名（作宾语用）
+  "SYRA_NOTHING_THERE_CHARACTER_NOTHING_THERE.titleObject": "一无所有",
+  // 解锁条件文案，{Prerequisite} 会被替换
+  "SYRA_NOTHING_THERE_CHARACTER_NOTHING_THERE.unlockText": "用[pink]{Prerequisite}[/pink]进行一局游戏来解锁这个角色。"
+}

@@ -1,0 +1,12 @@
+{
+  "SYRA_NOTHING_HERE_CARD_EMULATE.title": "效仿",
+  "SYRA_NOTHING_HERE_CARD_EMULATE.description": "获得 {Mimic:diff()} 点模仿。每回合开始时，回到手牌中。",
+  "SYRA_NOTHING_HERE_CARD_NOTHING_THERE_DEFEND.title": "防御",
+  "SYRA_NOTHING_HERE_CARD_NOTHING_THERE_DEFEND.description": "获得{Block:diff()}点格挡。",
+  "SYRA_NOTHING_HERE_CARD_NOTHING_THERE_STRIKE.title": "打击",
+  "SYRA_NOTHING_HERE_CARD_NOTHING_THERE_STRIKE.description": "造成{Damage:diff()}点伤害。",
+  "SYRA_NOTHING_HERE_CARD_HEAVY_BLOW.title": "重击",
+  "SYRA_NOTHING_HERE_CARD_HEAVY_BLOW.description": "[gold]保留[/gold]\n造成{Damage:diff()}点伤害。",
+  "SYRA_NOTHING_HERE_CARD_EXPOSE_WEAKNESS.title": "暴露弱点",
+  "SYRA_NOTHING_HERE_CARD_EXPOSE_WEAKNESS.description": "施加{VulnerablePower:diff()}层易伤。"
+}

@@ -1,0 +1,332 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\document\\Sts2_mod_make\\syra-nothing-here\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{41669C3F-525A-4B48-9AEA-DFC577CA8E91}|Syra_NothingHere.csproj|c:\\document\\sts2_mod_make\\syra-nothing-here\\scripts\\powers\\nothingtherelv2power.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41669C3F-525A-4B48-9AEA-DFC577CA8E91}|Syra_NothingHere.csproj|solutionrelative:scripts\\powers\\nothingtherelv2power.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41669C3F-525A-4B48-9AEA-DFC577CA8E91}|Syra_NothingHere.csproj|c:\\document\\sts2_mod_make\\syra-nothing-here\\scripts\\powers\\nothingtherelv3power.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41669C3F-525A-4B48-9AEA-DFC577CA8E91}|Syra_NothingHere.csproj|solutionrelative:scripts\\powers\\nothingtherelv3power.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41669C3F-525A-4B48-9AEA-DFC577CA8E91}|Syra_NothingHere.csproj|c:\\document\\sts2_mod_make\\syra-nothing-here\\scripts\\powers\\nothingtherelvmaneger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41669C3F-525A-4B48-9AEA-DFC577CA8E91}|Syra_NothingHere.csproj|solutionrelative:scripts\\powers\\nothingtherelvmaneger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41669C3F-525A-4B48-9AEA-DFC577CA8E91}|Syra_NothingHere.csproj|c:\\document\\sts2_mod_make\\syra-nothing-here\\scripts\\entry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41669C3F-525A-4B48-9AEA-DFC577CA8E91}|Syra_NothingHere.csproj|solutionrelative:scripts\\entry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41669C3F-525A-4B48-9AEA-DFC577CA8E91}|Syra_NothingHere.csproj|c:\\document\\sts2_mod_make\\syra-nothing-here\\scripts\\crads\\basic\\nothingtherestrike.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41669C3F-525A-4B48-9AEA-DFC577CA8E91}|Syra_NothingHere.csproj|solutionrelative:scripts\\crads\\basic\\nothingtherestrike.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41669C3F-525A-4B48-9AEA-DFC577CA8E91}|Syra_NothingHere.csproj|c:\\document\\sts2_mod_make\\syra-nothing-here\\scripts\\crads\\basic\\nothingtheredefend.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41669C3F-525A-4B48-9AEA-DFC577CA8E91}|Syra_NothingHere.csproj|solutionrelative:scripts\\crads\\basic\\nothingtheredefend.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41669C3F-525A-4B48-9AEA-DFC577CA8E91}|Syra_NothingHere.csproj|c:\\document\\sts2_mod_make\\syra-nothing-here\\scripts\\crads\\nothingtherecard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41669C3F-525A-4B48-9AEA-DFC577CA8E91}|Syra_NothingHere.csproj|solutionrelative:scripts\\crads\\nothingtherecard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41669C3F-525A-4B48-9AEA-DFC577CA8E91}|Syra_NothingHere.csproj|c:\\document\\sts2_mod_make\\syra-nothing-here\\scripts\\powers\\nothingtherelv1power.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41669C3F-525A-4B48-9AEA-DFC577CA8E91}|Syra_NothingHere.csproj|solutionrelative:scripts\\powers\\nothingtherelv1power.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41669C3F-525A-4B48-9AEA-DFC577CA8E91}|Syra_NothingHere.csproj|c:\\document\\sts2_mod_make\\syra-nothing-here\\scripts\\characters\\nothingthere.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41669C3F-525A-4B48-9AEA-DFC577CA8E91}|Syra_NothingHere.csproj|solutionrelative:scripts\\characters\\nothingthere.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41669C3F-525A-4B48-9AEA-DFC577CA8E91}|Syra_NothingHere.csproj|c:\\document\\sts2_mod_make\\syra-nothing-here\\scripts\\characters\\formawareanimationbackend.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41669C3F-525A-4B48-9AEA-DFC577CA8E91}|Syra_NothingHere.csproj|solutionrelative:scripts\\characters\\formawareanimationbackend.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41669C3F-525A-4B48-9AEA-DFC577CA8E91}|Syra_NothingHere.csproj|c:\\document\\sts2_mod_make\\syra-nothing-here\\scripts\\characters\\nothingtherecardpool.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41669C3F-525A-4B48-9AEA-DFC577CA8E91}|Syra_NothingHere.csproj|solutionrelative:scripts\\characters\\nothingtherecardpool.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41669C3F-525A-4B48-9AEA-DFC577CA8E91}|Syra_NothingHere.csproj|c:\\document\\sts2_mod_make\\syra-nothing-here\\scripts\\characters\\nothingtherepotionpool.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41669C3F-525A-4B48-9AEA-DFC577CA8E91}|Syra_NothingHere.csproj|solutionrelative:scripts\\characters\\nothingtherepotionpool.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41669C3F-525A-4B48-9AEA-DFC577CA8E91}|Syra_NothingHere.csproj|c:\\document\\sts2_mod_make\\syra-nothing-here\\scripts\\characters\\nothingthererelicpool.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41669C3F-525A-4B48-9AEA-DFC577CA8E91}|Syra_NothingHere.csproj|solutionrelative:scripts\\characters\\nothingthererelicpool.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41669C3F-525A-4B48-9AEA-DFC577CA8E91}|Syra_NothingHere.csproj|c:\\document\\sts2_mod_make\\syra-nothing-here\\scripts\\patches\\modresources.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41669C3F-525A-4B48-9AEA-DFC577CA8E91}|Syra_NothingHere.csproj|solutionrelative:scripts\\patches\\modresources.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41669C3F-525A-4B48-9AEA-DFC577CA8E91}|Syra_NothingHere.csproj|c:\\document\\sts2_mod_make\\syra-nothing-here\\scripts\\patches\\mykeywords.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41669C3F-525A-4B48-9AEA-DFC577CA8E91}|Syra_NothingHere.csproj|solutionrelative:scripts\\patches\\mykeywords.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41669C3F-525A-4B48-9AEA-DFC577CA8E91}|Syra_NothingHere.csproj|c:\\document\\sts2_mod_make\\syra-nothing-here\\scripts\\relics\\nothinghereformrelic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41669C3F-525A-4B48-9AEA-DFC577CA8E91}|Syra_NothingHere.csproj|solutionrelative:scripts\\relics\\nothinghereformrelic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41669C3F-525A-4B48-9AEA-DFC577CA8E91}|Syra_NothingHere.csproj|c:\\document\\sts2_mod_make\\syra-nothing-here\\syra_nothinghere.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{41669C3F-525A-4B48-9AEA-DFC577CA8E91}|Syra_NothingHere.csproj|solutionrelative:syra_nothinghere.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\document\\Sts2_mod_make\\syra-nothing-here\\build\\Syra_NothingHere.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:build\\Syra_NothingHere.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "NothingThereStrike.cs",
+              "DocumentMoniker": "C:\\document\\Sts2_mod_make\\syra-nothing-here\\Scripts\\Crads\\Basic\\NothingThereStrike.cs",
+              "RelativeDocumentMoniker": "Scripts\\Crads\\Basic\\NothingThereStrike.cs",
+              "ToolTip": "C:\\document\\Sts2_mod_make\\syra-nothing-here\\Scripts\\Crads\\Basic\\NothingThereStrike.cs",
+              "RelativeToolTip": "Scripts\\Crads\\Basic\\NothingThereStrike.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-09T12:51:30.353Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Entry.cs",
+              "DocumentMoniker": "C:\\document\\Sts2_mod_make\\syra-nothing-here\\Scripts\\Entry.cs",
+              "RelativeDocumentMoniker": "Scripts\\Entry.cs",
+              "ToolTip": "C:\\document\\Sts2_mod_make\\syra-nothing-here\\Scripts\\Entry.cs",
+              "RelativeToolTip": "Scripts\\Entry.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-05T11:50:50.803Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "NothingThereLvManeger.cs",
+              "DocumentMoniker": "C:\\document\\Sts2_mod_make\\syra-nothing-here\\Scripts\\powers\\NothingThereLvManeger.cs",
+              "RelativeDocumentMoniker": "Scripts\\powers\\NothingThereLvManeger.cs",
+              "ToolTip": "C:\\document\\Sts2_mod_make\\syra-nothing-here\\Scripts\\powers\\NothingThereLvManeger.cs",
+              "RelativeToolTip": "Scripts\\powers\\NothingThereLvManeger.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-09T10:45:13.436Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "NothingThereLv3Power.cs",
+              "DocumentMoniker": "C:\\document\\Sts2_mod_make\\syra-nothing-here\\Scripts\\powers\\NothingThereLv3Power.cs",
+              "RelativeDocumentMoniker": "Scripts\\powers\\NothingThereLv3Power.cs",
+              "ToolTip": "C:\\document\\Sts2_mod_make\\syra-nothing-here\\Scripts\\powers\\NothingThereLv3Power.cs",
+              "RelativeToolTip": "Scripts\\powers\\NothingThereLv3Power.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAA2wDcAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-09T10:04:47.524Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "NothingThereLv2Power.cs",
+              "DocumentMoniker": "C:\\document\\Sts2_mod_make\\syra-nothing-here\\Scripts\\powers\\NothingThereLv2Power.cs",
+              "RelativeDocumentMoniker": "Scripts\\powers\\NothingThereLv2Power.cs",
+              "ToolTip": "C:\\document\\Sts2_mod_make\\syra-nothing-here\\Scripts\\powers\\NothingThereLv2Power.cs",
+              "RelativeToolTip": "Scripts\\powers\\NothingThereLv2Power.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-09T09:39:23.351Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "NothingThereDefend.cs",
+              "DocumentMoniker": "C:\\document\\Sts2_mod_make\\syra-nothing-here\\Scripts\\Crads\\Basic\\NothingThereDefend.cs",
+              "RelativeDocumentMoniker": "Scripts\\Crads\\Basic\\NothingThereDefend.cs",
+              "ToolTip": "C:\\document\\Sts2_mod_make\\syra-nothing-here\\Scripts\\Crads\\Basic\\NothingThereDefend.cs",
+              "RelativeToolTip": "Scripts\\Crads\\Basic\\NothingThereDefend.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-09T12:51:09.06Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "NothingThereCard.cs",
+              "DocumentMoniker": "C:\\document\\Sts2_mod_make\\syra-nothing-here\\Scripts\\Crads\\NothingThereCard.cs",
+              "RelativeDocumentMoniker": "Scripts\\Crads\\NothingThereCard.cs",
+              "ToolTip": "C:\\document\\Sts2_mod_make\\syra-nothing-here\\Scripts\\Crads\\NothingThereCard.cs",
+              "RelativeToolTip": "Scripts\\Crads\\NothingThereCard.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-09T13:22:36.508Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "NothingThereLv1Power.cs",
+              "DocumentMoniker": "C:\\document\\Sts2_mod_make\\syra-nothing-here\\Scripts\\powers\\NothingThereLv1Power.cs",
+              "RelativeDocumentMoniker": "Scripts\\powers\\NothingThereLv1Power.cs",
+              "ToolTip": "C:\\document\\Sts2_mod_make\\syra-nothing-here\\Scripts\\powers\\NothingThereLv1Power.cs",
+              "RelativeToolTip": "Scripts\\powers\\NothingThereLv1Power.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABMAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-09T11:01:02.048Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "NothingThere.cs",
+              "DocumentMoniker": "C:\\document\\Sts2_mod_make\\syra-nothing-here\\Scripts\\characters\\NothingThere.cs",
+              "RelativeDocumentMoniker": "Scripts\\characters\\NothingThere.cs",
+              "ToolTip": "C:\\document\\Sts2_mod_make\\syra-nothing-here\\Scripts\\characters\\NothingThere.cs",
+              "RelativeToolTip": "Scripts\\characters\\NothingThere.cs",
+              "ViewState": "AgIAANAAAAAAAAAAAAAswAAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-06T10:54:53.123Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FormAwareAnimationBackend.cs",
+              "DocumentMoniker": "C:\\document\\Sts2_mod_make\\syra-nothing-here\\Scripts\\characters\\FormAwareAnimationBackend.cs",
+              "RelativeDocumentMoniker": "Scripts\\characters\\FormAwareAnimationBackend.cs",
+              "ToolTip": "C:\\document\\Sts2_mod_make\\syra-nothing-here\\Scripts\\characters\\FormAwareAnimationBackend.cs",
+              "RelativeToolTip": "Scripts\\characters\\FormAwareAnimationBackend.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAywDcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-09T13:52:47.69Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "NothingThereCardPool.cs",
+              "DocumentMoniker": "C:\\document\\Sts2_mod_make\\syra-nothing-here\\Scripts\\characters\\NothingThereCardPool.cs",
+              "RelativeDocumentMoniker": "Scripts\\characters\\NothingThereCardPool.cs",
+              "ToolTip": "C:\\document\\Sts2_mod_make\\syra-nothing-here\\Scripts\\characters\\NothingThereCardPool.cs",
+              "RelativeToolTip": "Scripts\\characters\\NothingThereCardPool.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-06T07:14:16.566Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "NothingTherePotionPool.cs",
+              "DocumentMoniker": "C:\\document\\Sts2_mod_make\\syra-nothing-here\\Scripts\\characters\\NothingTherePotionPool.cs",
+              "RelativeDocumentMoniker": "Scripts\\characters\\NothingTherePotionPool.cs",
+              "ToolTip": "C:\\document\\Sts2_mod_make\\syra-nothing-here\\Scripts\\characters\\NothingTherePotionPool.cs",
+              "RelativeToolTip": "Scripts\\characters\\NothingTherePotionPool.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-06T10:45:53.546Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "NothingThereRelicPool.cs",
+              "DocumentMoniker": "C:\\document\\Sts2_mod_make\\syra-nothing-here\\Scripts\\characters\\NothingThereRelicPool.cs",
+              "RelativeDocumentMoniker": "Scripts\\characters\\NothingThereRelicPool.cs",
+              "ToolTip": "C:\\document\\Sts2_mod_make\\syra-nothing-here\\Scripts\\characters\\NothingThereRelicPool.cs",
+              "RelativeToolTip": "Scripts\\characters\\NothingThereRelicPool.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAIAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-06T10:43:53.489Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ModResources.cs",
+              "DocumentMoniker": "C:\\document\\Sts2_mod_make\\syra-nothing-here\\Scripts\\patches\\ModResources.cs",
+              "RelativeDocumentMoniker": "Scripts\\patches\\ModResources.cs",
+              "ToolTip": "C:\\document\\Sts2_mod_make\\syra-nothing-here\\Scripts\\patches\\ModResources.cs",
+              "RelativeToolTip": "Scripts\\patches\\ModResources.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-09T10:10:15.951Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "MyKeywords.cs",
+              "DocumentMoniker": "C:\\document\\Sts2_mod_make\\syra-nothing-here\\Scripts\\patches\\MyKeywords.cs",
+              "RelativeDocumentMoniker": "Scripts\\patches\\MyKeywords.cs",
+              "ToolTip": "C:\\document\\Sts2_mod_make\\syra-nothing-here\\Scripts\\patches\\MyKeywords.cs",
+              "RelativeToolTip": "Scripts\\patches\\MyKeywords.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-09T09:40:42.966Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "NothingHereFormRelic.cs",
+              "DocumentMoniker": "C:\\document\\Sts2_mod_make\\syra-nothing-here\\Scripts\\relics\\NothingHereFormRelic.cs",
+              "RelativeDocumentMoniker": "Scripts\\relics\\NothingHereFormRelic.cs",
+              "ToolTip": "C:\\document\\Sts2_mod_make\\syra-nothing-here\\Scripts\\relics\\NothingHereFormRelic.cs",
+              "RelativeToolTip": "Scripts\\relics\\NothingHereFormRelic.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-09T09:50:53.345Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Syra_NothingHere.csproj",
+              "DocumentMoniker": "C:\\document\\Sts2_mod_make\\syra-nothing-here\\Syra_NothingHere.csproj",
+              "RelativeDocumentMoniker": "Syra_NothingHere.csproj",
+              "ToolTip": "C:\\document\\Sts2_mod_make\\syra-nothing-here\\Syra_NothingHere.csproj",
+              "RelativeToolTip": "Syra_NothingHere.csproj",
+              "ViewState": "AgIAABMAAAAAAAAAAAAAADEAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-08-05T11:51:12.455Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Syra_NothingHere.json",
+              "DocumentMoniker": "C:\\document\\Sts2_mod_make\\syra-nothing-here\\build\\Syra_NothingHere.json",
+              "RelativeDocumentMoniker": "build\\Syra_NothingHere.json",
+              "ToolTip": "C:\\document\\Sts2_mod_make\\syra-nothing-here\\build\\Syra_NothingHere.json",
+              "RelativeToolTip": "build\\Syra_NothingHere.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-08-05T11:55:32.143Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

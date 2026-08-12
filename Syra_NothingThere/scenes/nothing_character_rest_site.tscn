@@ -1,0 +1,114 @@
+[gd_scene load_steps=12 format=3 uid="uid://ds4fkk5agpmix"]
+
+[ext_resource type="Texture2D" uid="uid://bt4i7u01ijg61" path="res://NothingThere/egos/Nothing_Lv1/idle/body 3.png" id="1_5xx36"]
+[ext_resource type="Texture2D" uid="uid://cpvgcxuquoq5p" path="res://NothingThere/egos/Nothing_Lv1/idle/body 4.png" id="2_i4htx"]
+[ext_resource type="Texture2D" uid="uid://c8wchylcx6uei" path="res://NothingThere/egos/Nothing_Lv1/idle/head.png" id="3_con4w"]
+[ext_resource type="Texture2D" uid="uid://beqp5kia564rh" path="res://NothingThere/egos/Nothing_Lv1/idle/front hair.png" id="4_cyb42"]
+[ext_resource type="Texture2D" uid="uid://bujvd3tndas4m" path="res://NothingThere/egos/Nothing_Lv1/idle/face.png" id="5_pcwn2"]
+[ext_resource type="Texture2D" uid="uid://bq5qyiug4llu7" path="res://NothingThere/egos/Nothing_Lv1/idle/body .png" id="6_vres3"]
+[ext_resource type="Texture2D" uid="uid://c6eib2ufdcmfl" path="res://NothingThere/egos/Nothing_Lv1/idle/body 2.png" id="7_88uof"]
+[ext_resource type="Texture2D" uid="uid://ddrtxfpv8rslv" path="res://NothingThere/egos/Nothing_Lv1/idle/body 5.png" id="8_jjg6j"]
+[ext_resource type="Texture2D" uid="uid://xmbx5drtnc7d" path="res://NothingThere/egos/Nothing_Lv1/idle/body 6.png" id="9_al7yx"]
+[ext_resource type="Texture2D" uid="uid://cda46slb0thvu" path="res://NothingThere/egos/Nothing_Lv1/idle/Nothing_Lv1_Default.png" id="10_7ipvf"]
+[ext_resource type="Texture2D" uid="uid://ddj6c3cp6kdbb" path="res://NothingThere/egos/Nothing_Lv1/idle/解放战-罗兰-拟态（1）.png" id="11_nire2"]
+
+[node name="TestCharacterRestSite" type="Node2D"]
+
+[node name="idle" type="Node2D" parent="."]
+position = Vector2(-502, -625)
+rotation = -3.1415925
+
+[node name="leg" type="Sprite2D" parent="idle"]
+position = Vector2(-545, -618.00006)
+rotation = -3.1411185
+scale = Vector2(-1, 1)
+texture = ExtResource("1_5xx36")
+offset = Vector2(41.03959, -83.70793)
+
+[node name="torso" type="Sprite2D" parent="idle/leg"]
+position = Vector2(67.07756, -163.69543)
+texture = ExtResource("2_i4htx")
+offset = Vector2(-6.2653503, -58.75786)
+
+[node name="Head" type="Sprite2D" parent="idle/leg/torso"]
+position = Vector2(-43, -107.999985)
+rotation = 0.00020451177
+texture = ExtResource("3_con4w")
+offset = Vector2(-22, -67)
+
+[node name="FrontHair" type="Sprite2D" parent="idle/leg/torso/Head"]
+texture = ExtResource("4_cyb42")
+offset = Vector2(20, -87)
+
+[node name="Face" type="Sprite2D" parent="idle/leg/torso/Head"]
+texture = ExtResource("5_pcwn2")
+offset = Vector2(-32, -45)
+
+[node name="left_arm" type="Sprite2D" parent="idle/leg/torso"]
+z_index = -2
+position = Vector2(-50, -95)
+texture = ExtResource("6_vres3")
+offset = Vector2(-18, 79)
+
+[node name="left_cloak" type="Sprite2D" parent="idle/leg/torso"]
+z_index = -1
+position = Vector2(-12, -97)
+texture = ExtResource("7_88uof")
+offset = Vector2(-14, 124)
+
+[node name="right_cloak" type="Sprite2D" parent="idle/leg/torso"]
+position = Vector2(9.0047, -118.79846)
+rotation = 0.0008028097
+texture = ExtResource("8_jjg6j")
+offset = Vector2(86.99573, 140.79907)
+
+[node name="right_arm" type="Sprite2D" parent="idle/leg/torso"]
+position = Vector2(12, -121)
+texture = ExtResource("9_al7yx")
+offset = Vector2(52.099487, 157.09065)
+
+[node name="分解图参考" type="Sprite2D" parent="idle"]
+visible = false
+position = Vector2(630, -38.999996)
+texture = ExtResource("10_7ipvf")
+
+[node name="整体参考" type="Sprite2D" parent="idle"]
+visible = false
+position = Vector2(-777, 24)
+texture = ExtResource("11_nire2")
+
+[node name="ControlRoot" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+
+[node name="SelectionReticle" type="Control" parent="ControlRoot"]
+unique_name_in_owner = true
+anchors_preset = 0
+offset_left = -153.0
+offset_top = -350.0
+offset_right = 267.0
+offset_bottom = 320.0
+
+[node name="Hitbox" type="Control" parent="ControlRoot"]
+unique_name_in_owner = true
+anchors_preset = 0
+offset_left = -241.0
+offset_top = -476.0
+offset_right = 163.0
+offset_bottom = 28.0
+
+[node name="ThoughtBubbleRight" type="Control" parent="ControlRoot"]
+unique_name_in_owner = true
+anchors_preset = 0
+offset_left = 121.0
+offset_top = -125.0
+offset_right = 121.0
+offset_bottom = -125.0
+
+[node name="ThoughtBubbleLeft" type="Control" parent="ControlRoot"]
+unique_name_in_owner = true
+anchors_preset = 0
+offset_left = -113.0
+offset_top = -95.0
+offset_right = -113.0
+offset_bottom = -95.0

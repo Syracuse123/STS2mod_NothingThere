@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://icom65wxpg0l"]
+
+[node name="NothingCharacter" type="Node2D"]
+
+[node name="Visuals" type="Node2D" parent="."]
+
+[node name="Bounds" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 312.0
+offset_bottom = 27.0
+
+[node name="IntentPos" type="Marker2D" parent="."]
+
+[node name="CenterPos" type="Marker2D" parent="."]
+
+[node name="TalkPos" type="Marker2D" parent="."]

@@ -1,0 +1,13 @@
+{
+  "id": "Syra_NothingThere",
+  "name": "一无所有",
+  "author": "小叙",
+  "description": "一无所有角色mod",
+  "version": "v1.0.0",
+  "has_pck": true,
+  "has_dll": true,
+  "dependencies": [
+    { "id": "STS2-RitsuLib" }
+  ],
+  "affects_gameplay": true
+}
